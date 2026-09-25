@@ -1,23 +1,23 @@
 <div align="center">
 
-# 👋 Olá, eu sou o Wanderson!
+#  Olá, eu sou o Wanderson!
 
-🎓 Estudante de **Ciência da Computação**  
-💻 Focado em **Desenvolvimento Front-end**  
-🚀 Em constante aprendizado e evolução
+ Estudante de **Ciência da Computação**  
+ Focado em **Desenvolvimento Front-end**  
+ Em constante aprendizado e evolução
 
 </div>
 
 ---
 
-## 🧠 Sobre mim
+##  Sobre mim
 Sou estudante de Ciência da Computação com interesse em desenvolvimento web, especialmente no **Front-end**.  
 Gosto de criar interfaces modernas, responsivas e com boa experiência para o usuário.  
 Atualmente estudo e desenvolvo projetos utilizando **React** e **Tailwind CSS**.
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+##  Tecnologias & Ferramentas
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="HTML" />
@@ -32,7 +32,7 @@ Atualmente estudo e desenvolvo projetos utilizando **React** e **Tailwind CSS**.
 
 ---
 
-## 📊 Estatísticas do GitHub
+##  Estatísticas do GitHub
 
 <div align="center">
 
