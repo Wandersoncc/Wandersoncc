@@ -49,9 +49,9 @@ Atualmente estudo e desenvolvo projetos utilizando **React** e **Tailwind CSS**.
 
 ---
 
-## 🎯 Objetivos
-- Me consolidar como **Desenvolvedor Front-end**
-- Criar aplicações modernas com **React + Tailwind**
+## Objetivos
+- Me consolidar como **Desenvolvedor Full-Stack**
+- Criar aplicações modernas com **NEXT.JS**
 - Desenvolver projetos para portfólio
 - Evoluir em boas práticas, performance e UI/UX
 
